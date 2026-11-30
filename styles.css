@@ -12,15 +12,15 @@
 }
 
 :root {
-  --bg: #FFFFFF;
-  --surface: #F5F5F7;
-  --ink: #1D1D1F;
-  --secondary: #6E6E73;
+  --bg: #FBF8F3;        /* warm paper */
+  --surface: #F3EDE4;   /* warm stone */
+  --ink: #221D19;
+  --secondary: #6B6158;
   --accent: #8C1515;       /* Stanford Cardinal: links and accents */
   --accent-fill: #8C1515;  /* buttons and badges */
   --accent-ink: #FFFFFF;
-  --rule: #D2D2D7;
-  --nav: rgba(255, 255, 255, 0.72);
+  --rule: #E2D9CC;
+  --nav: rgba(251, 248, 243, 0.78);
 
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
   --gutter: 1.25rem;
@@ -29,14 +29,14 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #000000; --surface: #1C1C1E; --ink: #F5F5F7; --secondary: #A1A1A6;
-    --accent: #EC5B5B; --accent-fill: #B1040E; --accent-ink: #FFFFFF; --rule: #38383A; --nav: rgba(0, 0, 0, 0.72);
+    --bg: #14110E; --surface: #211C18; --ink: #F4EEE7; --secondary: #ADA399;
+    --accent: #EC5B5B; --accent-fill: #B1040E; --accent-ink: #FFFFFF; --rule: #3A322B; --nav: rgba(20, 17, 14, 0.76);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #000000; --surface: #1C1C1E; --ink: #F5F5F7; --secondary: #A1A1A6;
-  --accent: #EC5B5B; --accent-fill: #B1040E; --accent-ink: #FFFFFF; --rule: #38383A; --nav: rgba(0, 0, 0, 0.72);
+  --bg: #14110E; --surface: #211C18; --ink: #F4EEE7; --secondary: #ADA399;
+  --accent: #EC5B5B; --accent-fill: #B1040E; --accent-ink: #FFFFFF; --rule: #3A322B; --nav: rgba(20, 17, 14, 0.76);
   color-scheme: dark;
 }
 
@@ -92,16 +92,18 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .hero { padding: clamp(0.75rem, 2vw, 1.25rem) clamp(0.75rem, 2vw, 1.25rem) 0; }
 .stage {
   /* The studio backdrop is always light, in both color modes */
-  --ink: #1D1D1F; --secondary: #6E6E73; --accent: #8C1515; --accent-fill: #8C1515; --accent-ink: #FFFFFF;
+  --ink: #221D19; --secondary: #6B6158; --accent: #8C1515; --accent-fill: #8C1515; --accent-ink: #FFFFFF;
   position: relative; isolation: isolate; overflow: hidden;
   max-width: 96rem; margin-inline: auto;
   border-radius: 32px;
-  background: #E9E9E9;
+  background: #E3DBD0;
   color: var(--ink);
 }
 .stage-film { position: relative; aspect-ratio: 4 / 3; }
+/* A warm cast over the studio film: cream light instead of cool grey */
+.stage-film::after { content: ""; position: absolute; inset: 0; background: #F2E3CF; mix-blend-mode: multiply; opacity: 0.55; pointer-events: none; }
 .stage-film video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 85% 50%; display: block; }
-.stage-text { padding: clamp(1.75rem, 5vw, 2.5rem) clamp(1.5rem, 5vw, 2.5rem) clamp(2rem, 5vw, 2.75rem); background: linear-gradient(180deg, #E5E5E5 0, #F2F2F2 7rem); }
+.stage-text { padding: clamp(1.75rem, 5vw, 2.5rem) clamp(1.5rem, 5vw, 2.5rem) clamp(2rem, 5vw, 2.75rem); background: linear-gradient(180deg, #E0D8CE 0, #F0E9DF 7rem); }
 .stage h1 { font-size: clamp(3rem, 12vw, 5.75rem); font-weight: 700; line-height: 0.98; letter-spacing: -0.05em; }
 .stage h1 span { display: block; }
 .hero-line { margin-top: 1rem; max-width: 18ch; font-size: clamp(1.5rem, 2.8vw, 2.25rem); font-weight: 600; line-height: 1.12; letter-spacing: -0.03em; color: var(--secondary); text-wrap: balance; }
@@ -109,14 +111,15 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .hero-note { margin-top: 1.1rem; font-size: 0.875rem; color: var(--secondary); }
 .stage .button-quiet:hover { background: rgba(140, 21, 21, 0.06); }
+.stage .button-quiet { background: rgba(255, 251, 245, 0.45); }
 .film-toggle {
   position: absolute; right: 1rem; top: 1rem; z-index: 2;
   min-height: 2rem; padding: 0 0.85rem; border-radius: 999px; cursor: pointer;
-  font: 500 0.8125rem var(--font); color: #1D1D1F;
-  background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(0, 0, 0, 0.08);
+  font: 500 0.8125rem var(--font); color: #221D19;
+  background: rgba(251, 246, 238, 0.75); border: 1px solid rgba(34, 29, 25, 0.1);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
-.film-toggle:hover { background: #fff; }
+.film-toggle:hover { background: #FBF8F3; }
 
 @media (min-width: 56rem) {
   .stage { height: clamp(32rem, 44vw, 46rem); }
