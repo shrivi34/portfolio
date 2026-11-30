@@ -8,10 +8,11 @@
   <meta property="og:title" content="Vinayak G Raju">
   <meta property="og:description" content="AI products, built around the people who use them. Columbia MBA and MS. Former co-founder of Hiranya Pathaye Technologies.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="media/glass.jpg">
   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,15 +32,25 @@
   </header>
 
   <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <h1 id="hero-title">Vinayak G Raju</h1>
-      <p class="hero-line">I build AI products around the people who use them.</p>
-      <p class="hero-sub">MBA in Product Management and AI at Columbia Business School and MS in AI/ML at Columbia Engineering. Before that, four years as co-founder of Hiranya Pathaye Technologies, a B2B AI company in Bengaluru.</p>
-      <div class="hero-actions">
-        <a class="button" href="mailto:vraju28@gsb.columbia.edu">Email me</a>
-        <a class="button button-quiet" href="https://www.linkedin.com/in/vinayakr2" rel="me">LinkedIn</a>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="stage">
+        <div class="stage-film" aria-hidden="true">
+          <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="media/glass-poster.jpg">
+            <source src="media/glass.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="stage-text">
+          <h1 id="hero-title"><span>Vinayak</span> <span>G&nbsp;Raju</span></h1>
+          <p class="hero-line">I build AI products around the people who use them.</p>
+          <p class="hero-sub">MBA in Product Management and AI at Columbia Business School and MS in AI/ML at Columbia Engineering. Before that, four years as co-founder of Hiranya Pathaye Technologies, a B2B AI company in Bengaluru.</p>
+          <div class="hero-actions">
+            <a class="button" href="mailto:vraju28@gsb.columbia.edu">Email me</a>
+            <a class="button button-quiet" href="https://www.linkedin.com/in/vinayakr2" rel="me">LinkedIn</a>
+          </div>
+          <p class="hero-note">Based in New York. Eligible for 3-year STEM OPT.</p>
+        </div>
+        <button type="button" class="film-toggle" id="hero-toggle" aria-pressed="false">Pause film</button>
       </div>
-      <p class="hero-note">Based in New York. Eligible for 3-year STEM OPT.</p>
     </section>
 
     <section class="results wrap" id="results" aria-labelledby="results-title">
@@ -220,6 +231,6 @@
     <div class="wrap"><p>&copy; <span id="year">2026</span> Vinayak G Raju</p></div>
   </footer>
 
-  <script src="ransac.js?v=7" defer></script>
+  <script src="ransac.js?v=9" defer></script>
 </body>
 </html>
