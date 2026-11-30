@@ -5,9 +5,10 @@ Personal site, built as plain HTML, CSS and JavaScript with no build step, and s
 ## Files
 
 - `index.html` — all page content. Edit text here.
-- `styles.css` — colors (top of file), type and layout. Dark mode follows the visitor's system setting.
-- `ransac.js` — the live RANSAC demo in the hero.
-- `favicon.svg` — browser tab icon.
+- `styles.css` — colors (top of file), type and layout. Light and dark mode follow the visitor's system setting.
+- `ransac.js` — the live RANSAC demo and the footer year.
+- `projects/line/` — Line project film, poster and design document.
+- `fonts/` — Inter, used only on devices without the Apple system font (SIL Open Font License; license included).
 
 ## Updating the site
 

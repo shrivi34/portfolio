@@ -1,3 +1,26 @@
+// Page bits: footer year, and a pause control for the platform film.
+(() => {
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  const video = document.getElementById('hero-video');
+  const toggle = document.getElementById('hero-toggle');
+  if (!video || !toggle) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const sync = () => {
+    const paused = video.paused;
+    toggle.textContent = paused ? 'Play film' : 'Pause film';
+    toggle.setAttribute('aria-pressed', String(paused));
+  };
+  if (reduce.matches) { video.removeAttribute('autoplay'); video.pause(); }
+  toggle.addEventListener('click', () => {
+    if (video.paused) { const p = video.play(); if (p && p.catch) p.catch(() => {}); } else { video.pause(); }
+  });
+  video.addEventListener('play', sync);
+  video.addEventListener('pause', sync);
+  sync();
+})();
+
 // A small, live RANSAC demo: noisy points along a line plus outliers.
 // RANSAC samples random pairs, keeps the line with the most inliers,
 // then refits on those inliers. Least squares on all points is shown dashed.
@@ -8,8 +31,6 @@
   const ctx = canvas.getContext('2d');
   const statusEl = document.getElementById('ransac-status');
   const resetBtn = document.getElementById('ransac-reset');
-  const yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const darkScheme = window.matchMedia('(prefers-color-scheme: dark)');
@@ -98,16 +119,16 @@
     candidate = null;
     finished = true;
     const outliers = points.length - best.inliers.size;
-    setStatus(`Best line fits ${best.inliers.size} of ${points.length} points. ${outliers} outliers ignored.`);
+    setStatus(`The solid line fits ${best.inliers.size} of ${points.length} points and ignores ${outliers} outliers.`);
   }
 
   function setStatus(text) { if (statusEl) statusEl.textContent = text; }
 
   // Drawing
   function colors() {
-    const s = getComputedStyle(document.documentElement);
+    const s = getComputedStyle(canvas);
     const v = (name) => s.getPropertyValue(name).trim();
-    return { ink: v('--ink'), graphite: v('--graphite'), mist: v('--mist'), marigold: v('--marigold') };
+    return { ink: v('--ink'), graphite: v('--graphite'), mist: v('--rule'), marigold: v('--blue') };
   }
 
   let W = 0, H = 0, PAD = 20;
@@ -161,7 +182,7 @@
 
     if (lsLine) drawLine(lsLine, { color: c.graphite, width: 1.5, dash: [6, 6], alpha: 0.9 });
     if (candidate) drawLine(candidate, { color: c.graphite, width: 1, alpha: 0.55 });
-    if (best) drawLine(best, { color: c.ink, width: finished ? 2.5 : 2, alpha: finished ? 1 : 0.75 });
+    if (best) drawLine(best, { color: c.marigold, width: finished ? 2.5 : 2, alpha: finished ? 1 : 0.75 });
 
     points.forEach((p, i) => {
       const isIn = best && best.inliers.has(i);

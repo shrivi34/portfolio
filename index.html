@@ -4,341 +4,222 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vinayak G Raju</title>
-  <meta name="description" content="Vinayak G Raju: MBA in product management and AI at Columbia Business School, MS in AI/ML at Columbia Engineering, former co-founder and CEO of an AI software company.">
+  <meta name="description" content="Vinayak G Raju builds AI products around the people who use them. MBA in product management and AI at Columbia Business School, MS in AI/ML at Columbia Engineering, former co-founder of a B2B AI company.">
   <meta property="og:title" content="Vinayak G Raju">
-  <meta property="og:description" content="MBA (Product Management and AI) and MS in AI/ML at Columbia. Former co-founder and CEO of Hiranya Pathaye Technologies, a B2B AI software company.">
+  <meta property="og:description" content="AI products, built around the people who use them. Columbia MBA and MS. Former co-founder of Hiranya Pathaye Technologies.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#F1F5F8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#101B2B" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
+  <header class="nav">
+    <div class="wrap nav-inner">
       <a class="wordmark" href="#top">Vinayak G Raju</a>
       <nav aria-label="Sections">
         <ul>
-          <li><a href="#line">Line (HCDI)</a></li>
+          <li><a href="#results">Results</a></li>
           <li><a href="#work">Work</a></li>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <a class="feature-band" href="#line">
-      <span class="wrap feature-band-inner">
-        <span class="band-tag">New</span>
-        <span class="band-text"><strong>Line</strong>, subway navigation for newcomers to New York: my team&rsquo;s project for Human-Centered Design and Innovation at Columbia</span>
-        <span class="band-arrow" aria-hidden="true">&darr;</span>
-      </span>
-    </a>
-
-    <section class="hero wrap" id="top">
-      <div class="hero-text">
-        <h1>Vinayak<br>G&nbsp;Raju</h1>
-        <p class="lede">I&rsquo;m studying for an MBA in product management and AI at Columbia Business School and an MS in AI/ML at Columbia Engineering.</p>
-        <p class="lede">Before Columbia, I spent four years as co-founder and CEO of Hiranya Pathaye Technologies, a B2B AI software company in Bengaluru, taking LLM products from customer interviews to production.</p>
-        <ul class="hero-links">
-          <li><a href="mailto:vgr2110@gsb.columbia.edu">vgr2110@gsb.columbia.edu</a></li>
-          <li><a href="https://www.linkedin.com/in/vinayakr2" rel="me">LinkedIn</a></li>
-        </ul>
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <h1 id="hero-title">Vinayak G Raju</h1>
+      <p class="hero-line">I build AI products around the people who use them.</p>
+      <p class="hero-sub">MBA in Product Management and AI at Columbia Business School and MS in AI/ML at Columbia Engineering. Before that, four years as co-founder of Hiranya Pathaye Technologies, a B2B AI company in Bengaluru.</p>
+      <div class="hero-actions">
+        <a class="button" href="mailto:vraju28@gsb.columbia.edu">Email me</a>
+        <a class="button button-quiet" href="https://www.linkedin.com/in/vinayakr2" rel="me">LinkedIn</a>
       </div>
-
-      <figure class="ransac">
-        <div class="plot">
-          <canvas id="ransac" role="img" aria-label="Scatter plot of points along a line with scattered outliers. A solid line fitted by RANSAC follows the main trend; a dashed least-squares line is pulled away by the outliers."></canvas>
-        </div>
-        <div class="plot-bar">
-          <p class="plot-status" id="ransac-status">Fitting a line&hellip;</p>
-          <button type="button" class="plot-button" id="ransac-reset">New data</button>
-        </div>
-        <figcaption>
-          <strong>RANSAC, running live.</strong> It tests lines through random pairs of points and keeps the one most points agree with. The dashed line is ordinary least squares, dragged off course by the outliers. My first-author paper, <em>Smart RANSAC</em>, builds on this method.
-        </figcaption>
-      </figure>
+      <p class="hero-note">Based in New York. Eligible for 3-year STEM OPT.</p>
     </section>
 
-    <section class="feature" id="line" aria-labelledby="line-title">
-      <div class="wrap">
-      <header class="feature-head">
-        <p class="eyebrow"><span class="eyebrow-tag">Featured project</span> Human-Centered Design and Innovation (IEME E4201), Columbia, fall 2026</p>
-        <h2 class="feature-title" id="line-title">Line</h2>
-        <p class="feature-tagline">Subway navigation that helps international professionals new to New York avoid unforced errors on their commute, from the first step underground to the right corner above it.</p>
-      </header>
-
-      <div class="feature-grid">
-        <figure class="feature-film">
-          <video controls preload="metadata" playsinline poster="projects/line/line-film-poster.jpg" aria-label="Line concept film">
-            <source src="projects/line/line-concept-film.mp4" type="video/mp4">
-            <a href="projects/line/line-concept-film.mp4">Watch the Line concept film (MP4)</a>
-          </video>
-          <figcaption><strong>Concept film, one minute.</strong> A new hire&rsquo;s first commute in New York, from her front door to the office, with Line guiding each step.</figcaption>
+    <section class="results wrap" id="results" aria-labelledby="results-title">
+      <h2 class="section-title" id="results-title">Results at a glance</h2>
+      <div class="bento">
+        <figure class="tile tile-demo">
+          <div class="tile-head">
+            <p class="tile-kicker">IEEE first author</p>
+            <p class="tile-text">My paper <cite>Smart RANSAC</cite> builds on this method. It&rsquo;s running live: the red line ignores the outliers that drag ordinary least squares (dashed) off course.</p>
+          </div>
+          <div class="plot">
+            <canvas id="ransac" role="img" aria-label="Scatter plot of points along a line with scattered outliers. A solid red line fitted by RANSAC follows the main trend; a dashed least-squares line is pulled away by the outliers."></canvas>
+          </div>
+          <div class="plot-bar">
+            <p class="plot-status" id="ransac-status" aria-live="polite">Fitting a line&hellip;</p>
+            <button type="button" class="plot-button" id="ransac-reset">New points</button>
+          </div>
         </figure>
 
-        <div class="feature-story">
-          <div class="feature-block">
-            <h3>The problem</h3>
-            <p>The line we heard most in interviews with New Yorkers: &ldquo;People don&rsquo;t know where to go in the subway.&rdquo; For someone in their first week at a new job, a wrong entrance, a compass-style &ldquo;Exit NW&rdquo; or a dead signal underground turns an ordinary delay into arriving late.</p>
-            <dl class="stats">
-              <div><dt class="stat-num">472</dt><dd class="stat-label">subway stations</dd></div>
-              <div><dt class="stat-num">4.0M</dt><dd class="stat-label">weekday riders (MTA, 2025)</dd></div>
-              <div><dt class="stat-num">46%</dt><dd class="stat-label">of NYC&rsquo;s workforce are immigrants</dd></div>
-            </dl>
-          </div>
-
-          <div class="feature-block">
-            <h3>What we designed</h3>
-            <p>Line numbers every subway entrance and exit, then guides riders through each checkpoint: the entrance for the right platform, the car and door nearest their exit, a buzz the moment they head the wrong way, and the exit to take, with left and right turns instead of compass points. It works offline, in the rider&rsquo;s own language, and can project arrows onto the station floor through the phone camera or smart glasses.</p>
-          </div>
-
-          <p class="result">3 of 3 riders who tested the concept chose Line as the most helpful option, over Exit Strategy and the MTA app.</p>
-        </div>
-      </div>
-
-      <figure class="screens">
-        <div class="screens-scroll" tabindex="0" role="region" aria-label="Line prototype screens">
-          <img src="projects/line/line-screens.jpg" width="1600" height="484" loading="lazy" alt="Seven phone screens from the Line prototype: plan the route, find the numbered entrance, stand at the right car and door, a wrong-way warning, take the right exit, a street map of numbered exits, and AR arrows on the station floor.">
-        </div>
-        <figcaption><strong>The prototype covers the whole trip.</strong> <span class="scroll-hint">Swipe to see all seven screens. </span>Plan, enter, board, get nudged back on track, exit, and follow the route in AR.</figcaption>
-      </figure>
-
-      <div class="feature-lower">
-        <div class="feature-learn">
-          <h3>What the research changed</h3>
-          <ol class="insights">
-            <li>
-              <p class="insight">Compass directions fail newcomers.</p>
-              <p class="so">So Line says &ldquo;turn left,&rdquo; never &ldquo;go NW.&rdquo;</p>
-            </li>
-            <li>
-              <p class="insight">The first mistake happens at the entrance.</p>
-              <p class="so">So Line routes riders to the numbered entrance for their platform.</p>
-            </li>
-            <li>
-              <p class="insight">Newcomers already trust numbered exits.</p>
-              <p class="so">So Line brings the system riders know from Tokyo and Seoul to New York.</p>
-            </li>
-            <li>
-              <p class="insight">Small errors compound into misery.</p>
-              <p class="so">So Line removes the avoidable errors, and a delay stays just a delay.</p>
-            </li>
-            <li>
-              <p class="insight">Guidance has to live on the rider&rsquo;s own device.</p>
-              <p class="so">So Line runs on the phone and pairs with riders&rsquo; own watches and glasses.</p>
-            </li>
-          </ol>
-        </div>
-
-        <aside class="feature-aside" aria-label="Project details">
-          <a class="poster-thumb" href="projects/line/line-poster.pdf">
-            <img src="projects/line/line-poster.jpg" width="1400" height="1082" loading="lazy" alt="The Line project poster: the problem, the app, who it is for, how it works, what riders said, the ecosystem, a comparison with alternatives, and AR and wearables.">
-            <span>Project poster (PDF)</span>
-          </a>
-          <dl class="feature-facts">
-            <div>
-              <dt>Team</dt>
-              <dd>Nikolai Sie, Brian Dongwoo Lee, Daniel Shachar and me</dd>
-            </div>
-            <div>
-              <dt>Methods</dt>
-              <dd>Interviews with NYC commuters, journey mapping, competitor review, concept testing with three riders</dd>
-            </div>
-            <div>
-              <dt>Materials</dt>
-              <dd><a href="projects/line/line-design-document.pdf">Design document (PDF)</a><br><a href="projects/line/line-concept-film.mp4">Concept film (MP4)</a></dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
+        <div class="tile"><p class="stat">75%</p><p class="tile-text">lower cost per invoice after moving StormInvoice from GPT-4 to a fine-tuned Llama&#8209;3</p></div>
+        <div class="tile"><p class="stat">5&times;</p><p class="tile-text">the throughput of manual entry for two paying accounting firms</p></div>
+        <div class="tile"><p class="stat">$100K+</p><p class="tile-text">a year in SAP fees avoided by each of two clients we moved to ERPNext</p></div>
+        <div class="tile"><p class="stat">9 of 15</p><p class="tile-text">proposals won while bootstrapping to 5+ enterprise clients</p></div>
+        <div class="tile"><p class="stat">40%</p><p class="tile-text">faster order processing with an AI copilot on ERPNext</p></div>
+        <div class="tile"><p class="stat">3 of 3</p><p class="tile-text">riders chose Line, our Columbia design project, over existing apps</p></div>
+        <div class="tile"><p class="stat">Top 150</p><p class="tile-text">of 74,000+ entrants in the Amazon ML Challenge 2024</p></div>
+        <div class="tile"><p class="stat stat-word">Best Prototype</p><p class="tile-text">Miro AI Buildathon, with a zero-to-one AI app for restaurant compliance</p></div>
       </div>
     </section>
 
-    <section class="section wrap" id="work" aria-labelledby="work-title">
-      <h2 class="section-title" id="work-title">Work</h2>
-      <div class="section-body">
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <h2 class="section-title" id="work-title">Selected work</h2>
 
-        <article class="org">
-          <header class="org-head">
-            <h3>Hiranya Pathaye Technologies</h3>
-            <p class="org-meta">Co-founder and CEO (head of product), 2022&ndash;2026, Bengaluru</p>
-          </header>
-          <p class="prose">A B2B AI software and consulting start-up recognized under the Government of India&rsquo;s Startup India (DPIIT) program. I owned the P&amp;L, product vision, roadmap and go-to-market for an AI product portfolio and a software services practice.</p>
+      <article class="case">
+        <header class="case-head">
+          <h3>StormInvoice</h3>
+          <p class="case-meta">AI invoice automation. Hiranya Pathaye, product lead</p>
+        </header>
+        <dl class="case-story">
+          <div><dt>The people</dt><dd>Chartered accountants keying in invoices by hand. In discovery interviews they told us it was slow and error-prone.</dd></div>
+          <div><dt>What I did</dt><dd>Turned their pain points into a prioritized MVP spec, launched, then moved the model from a GPT-4 prototype to a self-hosted, fine-tuned Llama-3 with OCR.</dd></div>
+          <div><dt>Outcome</dt><dd>Two paying firms handling about 10,000 invoices a year, with cost per invoice down about 75% and five times the throughput.</dd></div>
+        </dl>
+      </article>
 
-          <div class="projects">
-            <article class="project">
-              <div class="project-head">
-                <h4>StormInvoice</h4>
-                <p>AI invoice automation for accountants</p>
-              </div>
-              <div class="project-body">
-                <p>Chartered accountants and financial services firms told us the same thing in discovery interviews: invoice entry was manual, slow and error-prone. I turned their pain points into a prioritized MVP spec, then took the product from a GPT-4 prototype to a self-hosted, fine-tuned Llama-3 model with OCR.</p>
-                <p class="result">About 75% lower cost per invoice and 5x the throughput of manual entry.</p>
-              </div>
-            </article>
+      <article class="case">
+        <header class="case-head">
+          <h3>Clinical decision support</h3>
+          <p class="case-meta">LLM and retrieval for rural India. Hiranya Pathaye</p>
+        </header>
+        <dl class="case-story">
+          <div><dt>The people</dt><dd>Clinicians in low-connectivity areas, many working from basic feature phones and in several languages.</dd></div>
+          <div><dt>What I did</dt><dd>User research showed patient self-diagnosis was the wrong starting point, so we pivoted to clinician workflows. I evaluated the fine-tuned LLM and its retrieval layer for accuracy and bias on BODH, India&rsquo;s health-AI benchmark.</dd></div>
+          <div><dt>Outcome</dt><dd>A clinician-facing product piloted with clinics, with multilingual NLP and feature-phone access.</dd></div>
+        </dl>
+      </article>
 
-            <article class="project">
-              <div class="project-head">
-                <h4>Clinical decision support</h4>
-                <p>AI for clinicians in rural India</p>
-              </div>
-              <div class="project-body">
-                <p>Designed for low-connectivity settings, with multilingual NLP and access from basic feature phones. User research showed that patient self-diagnosis was the wrong place to start, so we pivoted to clinician-facing workflows.</p>
-                <p>I evaluated the fine-tuned open-source LLM and its retrieval layer for accuracy and bias on BODH, the Government of India&rsquo;s health-AI benchmark.</p>
-              </div>
-            </article>
+      <article class="case">
+        <header class="case-head">
+          <h3>ERPNext and its AI copilot</h3>
+          <p class="case-meta">Generative AI for enterprise workflows. Hiranya Pathaye</p>
+        </header>
+        <dl class="case-story">
+          <div><dt>The people</dt><dd>Leaders of two mid-market firms weighing an expensive SAP rollout.</dd></div>
+          <div><dt>What I did</dt><dd>Built the total-cost-of-ownership and ROI model that persuaded them to adopt customized open-source ERPNext, then a copilot that lets staff run ERP workflows in plain language.</dd></div>
+          <div><dt>Outcome</dt><dd>Each firm avoided an estimated $100K or more a year in SAP fees and cut order-processing time by 40%.</dd></div>
+        </dl>
+      </article>
 
-            <article class="project">
-              <div class="project-head">
-                <h4>ERPNext copilot</h4>
-                <p>Plain-language ERP workflows</p>
-              </div>
-              <div class="project-body">
-                <p>A cost-benefit analysis I led persuaded two client organizations to adopt customized open-source Frappe ERPNext instead of SAP, avoiding SAP license costs. We then built a generative AI copilot that adds a natural-language interface to their ERP workflows.</p>
-              </div>
-            </article>
-
-            <article class="project">
-              <div class="project-head">
-                <h4>Client delivery</h4>
-                <p>10+ engagements on AWS and Azure</p>
-              </div>
-              <div class="project-body">
-                <p>Won client projects through competitive bidding, leading proposals, solution design and pricing. Delivered custom ERPs, document management systems and web platforms, keeping client stakeholders and engineers aligned on scope and milestones across the full development cycle.</p>
-              </div>
-            </article>
-          </div>
-        </article>
-
-        <article class="org">
-          <header class="org-head">
-            <h3>Schneider Electric</h3>
-            <p class="org-meta">Software development intern, summer 2021, Bengaluru</p>
-          </header>
-          <p class="prose">Architected a multi-level certificate authority system with Terraform CDK and delivered a production-ready proof of concept to replace a paid vendor tool, designed to save more than $45,000 a year in licensing.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section wrap" id="research" aria-labelledby="research-title">
-      <h2 class="section-title" id="research-title">Research and recognition</h2>
-      <div class="section-body">
-        <ul class="entries">
-          <li class="entry">
-            <p class="entry-title">Smart RANSAC: A Robust Approach</p>
-            <p class="entry-meta">First author, IEEE CITDS 2024</p>
-          </li>
-          <li class="entry">
-            <p class="entry-title">Cumulative Prospect Theory and SVM for Portfolio Optimization</p>
-            <p class="entry-meta">IEEE MoSICom 2025</p>
-          </li>
-          <li class="entry">
-            <p class="entry-title">Amazon ML Challenge 2024</p>
-            <p class="entry-meta">Top 150 of more than 74,000 entrants</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap" id="education" aria-labelledby="education-title">
-      <h2 class="section-title" id="education-title">Education</h2>
-      <div class="section-body">
-        <ol class="timeline">
-          <li>
-            <p class="when">2026&ndash;2028</p>
-            <div>
-              <p class="entry-title">Columbia Business School</p>
-              <p class="entry-meta">MBA, Product Management and AI. Member of the Artificial Intelligence Club and Technology Club.</p>
-            </div>
-          </li>
-          <li>
-            <p class="when">2026&ndash;2028</p>
-            <div>
-              <p class="entry-title">Columbia Engineering</p>
-              <p class="entry-meta">MS, Artificial Intelligence and Machine Learning</p>
-            </div>
-          </li>
-          <li>
-            <p class="when">2023&ndash;2025</p>
-            <div>
-              <p class="entry-title">Manipal Institute of Technology</p>
-              <p class="entry-meta">MTech in AI (Machine Intelligence and Decision Science)</p>
-            </div>
-          </li>
-          <li>
-            <p class="when">2018&ndash;2022</p>
-            <div>
-              <p class="entry-title">Manipal Institute of Technology</p>
-              <p class="entry-meta">BTech in Computer Science, minor in Business Management</p>
-            </div>
-          </li>
+      <article class="case case-feature">
+        <header class="case-head">
+          <h3>Line</h3>
+          <p class="case-meta">Human-Centered Design and Innovation, Columbia, fall 2026. With Nikolai Sie, Brian Dongwoo Lee and Daniel Shachar</p>
+        </header>
+        <dl class="case-story">
+          <div><dt>The people</dt><dd>International professionals new to New York, for whom a wrong subway entrance or a compass-style &ldquo;Exit NW&rdquo; turns a delay into arriving late.</dd></div>
+          <div><dt>What we did</dt><dd>Numbered every entrance and exit, then guided riders with left and right turns, a buzz when they head the wrong way, offline support in their own language, and AR arrows on the station floor.</dd></div>
+          <div><dt>Outcome</dt><dd>All three riders who tested the concept chose Line over Exit Strategy and the MTA app.</dd></div>
+        </dl>
+        <ol class="process" aria-label="How we worked">
+          <li><span>Interviews with NYC commuters</span></li>
+          <li><span>Journey mapping</span></li>
+          <li><span>Competitor review</span></li>
+          <li><span>Concept tests with three riders</span></li>
         </ol>
-      </div>
+        <div class="case-media">
+          <figure class="film">
+            <video controls preload="none" playsinline poster="projects/line/line-film-poster.jpg" aria-label="Line concept film">
+              <source src="projects/line/line-concept-film.mp4" type="video/mp4">
+              <a href="projects/line/line-concept-film.mp4">Watch the Line concept film (MP4)</a>
+            </video>
+            <figcaption>Concept film, one minute</figcaption>
+          </figure>
+          <ul class="links">
+            <li><a href="projects/line/line-design-document.pdf">Design document (PDF)</a></li>
+            <li><a href="projects/line/line-poster.pdf">Project poster (PDF)</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <header class="case-head">
+          <h3>Agentic career assistant</h3>
+          <p class="case-meta">Agentic AI workflow. Columbia Engineering</p>
+        </header>
+        <dl class="case-story">
+          <div><dt>The people</dt><dd>MBA students juggling recruiting messages across too many inboxes.</dd></div>
+          <div><dt>What I did</dt><dd>Built an agent that gathers messages and deadlines from Outlook, Gmail, WhatsApp and 12twenty, Columbia&rsquo;s career platform.</dd></div>
+          <div><dt>Outcome</dt><dd>One dashboard of next actions instead of four places to check.</dd></div>
+        </dl>
+      </article>
     </section>
 
-    <section class="section wrap" id="leadership" aria-labelledby="leadership-title">
-      <h2 class="section-title" id="leadership-title">Speaking and mentoring</h2>
-      <div class="section-body">
-        <p class="prose">As president of Speak to Lead Toastmasters, I led more than 30 members and 7 officers to the Golden Gavel, the highest regional honor. I also served as club mentor for the Toastmasters club at Great Lakes Institute of Management.</p>
-      </div>
-    </section>
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title">About</h2>
 
-    <section class="section wrap" id="skills" aria-labelledby="skills-title">
-      <h2 class="section-title" id="skills-title">Skills</h2>
-      <div class="section-body">
-        <dl class="skills">
-          <div>
-            <dt>Product</dt>
-            <dd>Product strategy, customer discovery, user interviews, MVP and requirements definition, prioritization, go-to-market, executive communication, cross-functional stakeholder management</dd>
-          </div>
-          <div>
-            <dt>Analytical</dt>
-            <dd>LLM benchmarking, hypothesis testing, unit economics, game theory, ML fairness</dd>
-          </div>
-          <div>
-            <dt>Technical</dt>
-            <dd>PyTorch, TensorFlow, Transformers, LLMs (Llama-3, DeepSeek-V3), RAG; AWS, Azure, Terraform, Docker, Kubernetes, CI/CD; Python, SQL, C++, Java; Flask, Django, React</dd>
-          </div>
-          <div>
-            <dt>Certifications</dt>
-            <dd>Machine Learning (Stanford, Coursera); Neural Networks and Deep Learning (DeepLearning.AI)</dd>
-          </div>
-          <div>
-            <dt>Languages</dt>
-            <dd>Tamil (native), Hindi (fluent)</dd>
-          </div>
+      <div class="about-grid">
+        <div class="panel">
+          <h3>Experience</h3>
+          <ul class="rows">
+            <li><p class="row-title">Hiranya Pathaye Technologies</p><p class="row-meta">Co-founder. Bengaluru, 2022&ndash;2026</p><p class="row-text">B2B AI products start-up recognized under India&rsquo;s Startup India (DPIIT) program. Owned the P&amp;L, product vision, roadmap and go-to-market; led 10+ client engagements on AWS and Azure with a ten-person team.</p></li>
+            <li><p class="row-title">Schneider Electric</p><p class="row-meta">Software development intern. Bengaluru, 2021</p><p class="row-text">Built a multi-level certificate authority system with Terraform CDK, replacing a paid vendor tool and saving more than $45,000 a year.</p></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Education</h3>
+          <ul class="rows">
+            <li><p class="row-title">Columbia Business School</p><p class="row-meta">MBA, Product Management and AI, 2026&ndash;2028</p></li>
+            <li><p class="row-title">Columbia Engineering</p><p class="row-meta">MS, Artificial Intelligence and Machine Learning, 2026&ndash;2028</p></li>
+            <li><p class="row-title">Manipal Institute of Technology</p><p class="row-meta">MTech in AI, 2023&ndash;2025; BTech in Computer Science, 2018&ndash;2022</p></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Research</h3>
+          <ul class="rows">
+            <li><p class="row-title"><cite>Smart RANSAC: A Robust Approach</cite></p><p class="row-meta">First author, IEEE CITDS 2024</p></li>
+            <li><p class="row-title"><cite>Cumulative Prospect Theory and SVM for Portfolio Optimization</cite></p><p class="row-meta">IEEE MoSICom 2025</p></li>
+            <li><p class="row-title">DiffDock on Kaggle</p><p class="row-meta">Diffusion-based molecular docking on NVIDIA GPUs on AWS</p></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Leadership</h3>
+          <ul class="rows">
+            <li><p class="row-title">Speak to Lead Toastmasters, president</p><p class="row-meta">Led 30+ members and 7 officers to the Golden Gavel, the highest regional honor. Later mentored the Great Lakes Institute of Management club.</p></li>
+            <li><p class="row-title">Columbia AI Club and Technology Club</p><p class="row-meta">Member</p></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="skills">
+        <h3>Skills</h3>
+        <dl>
+          <div><dt>Product</dt><dd><ul class="chips"><li>Strategy and roadmap</li><li>Customer discovery</li><li>User interviews</li><li>MVP and requirements</li><li>Prioritization</li><li>Go-to-market</li><li>Stakeholder management</li></ul></dd></div>
+          <div><dt>AI and ML</dt><dd><ul class="chips"><li>LLMs</li><li>Fine-tuning</li><li>RAG</li><li>Agentic workflows</li><li>LLM benchmarking</li><li>ML fairness</li><li>PyTorch</li><li>Transformers</li></ul></dd></div>
+          <div><dt>Engineering</dt><dd><ul class="chips"><li>Python</li><li>SQL</li><li>AWS</li><li>Azure</li><li>Terraform</li><li>Docker</li><li>Kubernetes</li><li>React</li></ul></dd></div>
+          <div><dt>Business</dt><dd><ul class="chips"><li>TCO and ROI modeling</li><li>Unit economics</li><li>Hypothesis testing</li><li>Game theory</li></ul></dd></div>
+          <div><dt>Languages</dt><dd><ul class="chips"><li>English</li><li>Tamil (native)</li><li>Hindi</li></ul></dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
-      <h2 class="section-title" id="contact-title">Contact</h2>
-      <div class="section-body">
-        <p class="contact-lead">Email is the fastest way to reach me.</p>
-        <p class="contact-email"><a href="mailto:vgr2110@gsb.columbia.edu">vgr2110@gsb.columbia.edu</a></p>
-        <ul class="contact-links">
-          <li><a href="https://www.linkedin.com/in/vinayakr2" rel="me">linkedin.com/in/vinayakr2</a></li>
-          <li>Based in New York. Eligible for 3-year STEM OPT.</li>
-        </ul>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Let&rsquo;s build something people love.</h2>
+        <p>Email is the fastest way to reach me.</p>
+        <div class="hero-actions">
+          <a class="button" href="mailto:vraju28@gsb.columbia.edu">vraju28@gsb.columbia.edu</a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/vinayakr2" rel="me">LinkedIn</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>&copy; <span id="year">2026</span> Vinayak G Raju</p>
-    </div>
+  <footer class="footer">
+    <div class="wrap"><p>&copy; <span id="year">2026</span> Vinayak G Raju</p></div>
   </footer>
 
-  <script src="ransac.js" defer></script>
+  <script src="ransac.js?v=7" defer></script>
 </body>
 </html>
